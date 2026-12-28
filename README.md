@@ -8,10 +8,6 @@ Companies may need to send different email notifications to employees based on t
 
 This workflow automates the process by reading employee data, routing each record to the relevant department, checking whether the employee is Active, and sending the appropriate email only when the status condition is met.
 
-## Workflow
-
-![n8n workflow execution screenshot](screenshots/workflow-output.webp)
-
 **Workflow path:**
 
 `Manual Trigger → Google Sheets (Get rows) → Switch (Department) → If (Active Status) → Gmail`
